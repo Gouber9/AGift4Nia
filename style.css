@@ -1,0 +1,112 @@
+body {
+    user-select: none;
+    margin: 0;
+    height: 300vh;
+    animation: BackgroundA linear both;
+    animation-timeline: scroll();
+    padding: 55px;
+}
+
+@keyframes BackgroundA {
+    0% {
+        background-color: rgb(243, 230, 255);
+    }
+
+    50% {
+        background-color: rgb(254, 244, 244);
+    }
+
+    100% {
+        background-color: rgb(229, 253, 255);
+    }
+}
+
+.faderin {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.6s ease-out;
+}
+
+.faderin.is-visible {
+    opacity: 1;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 72px;
+    color:white;
+}
+
+h2 {
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 550;
+    font-style: normal;
+    color:white;
+}
+
+img {
+    text-align: center;
+    width: 490px;
+    height: auto;
+}
+
+
+p {
+    flex-direction: row;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color:white;
+}
+
+a {
+    flex-direction: row;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color:white;
+    padding-bottom: 20px;
+}
+
+ul {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color:white;
+}
+
+.int {
+    display: flex;
+    justify-content: center;
+    transition: letter-spacing 0.3s ease transform 0.2s ease-in-out;
+    transition: font-size 0.4s ease-in-out;
+}
+
+.int:hover {
+    letter-spacing: 2px;
+    font-size: 90px;
+}
+
+#video-container {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -55px;
+    z-index: -1;
+}
